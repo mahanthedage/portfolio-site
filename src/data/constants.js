@@ -287,7 +287,7 @@ export const experiences = [
     skills: [
       "ReactJS",
       "Redux",
-      "Spring Boot",,
+      "Spring Boot",
       "HTML",
       "CSS",
       "JavaScript",
@@ -304,7 +304,7 @@ export const experiences = [
     skills: [
       "ReactJS",
       "Redux",
-      "Spring Boot",,
+      "Spring Boot",
       "HTML",
       "CSS",
       "JavaScript",
